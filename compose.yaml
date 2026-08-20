@@ -1,0 +1,13 @@
+services:
+  justchords:
+    build: .
+    image: justchords:local
+    container_name: justchords
+    restart: unless-stopped
+    # Bound to loopback only — the tailnet is the front door (see `tailscale serve`).
+    ports:
+      - "127.0.0.1:8787:8787"
+    environment:
+      TZ: Europe/London
+    volumes:
+      - ./data:/data

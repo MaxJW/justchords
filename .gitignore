@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+.env
+.env.*
+data/
+*.db
+*.db-wal
+*.db-shm
+*.tsbuildinfo
+.DS_Store
+.claude/settings.local.json
