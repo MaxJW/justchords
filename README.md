@@ -17,6 +17,32 @@ transpose button.
   chords. Works with no login at all.
 - **Installable PWA** — standalone fullscreen app on iOS and Android.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/search.png" width="320" alt="Search results for Fleetwood Mac, each version showing its rating and vote count">
+      <br><sub><b>Search</b> — every version, ranked by votes</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/song.png" width="320" alt="Chord sheet for Mr Blue Sky with chords above the lyrics">
+      <br><sub><b>Chord sheet</b> — transpose, capo and text size along the bottom</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/piano.png" width="320" alt="Piano keyboard diagram showing the notes F, A and C highlighted for an F chord">
+      <br><sub><b>Tap any chord</b> — see its notes on a keyboard</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/charts.png" width="320" alt="The Official UK Singles Chart with album artwork, one tap to each song's chords">
+      <br><sub><b>UK Charts</b> — live, and no Spotify login needed</sub>
+    </td>
+  </tr>
+</table>
+
+
 ## Quick start (local)
 
 Requires **Node.js 22+** and a C toolchain (`better-sqlite3` compiles from
